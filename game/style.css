@@ -1,0 +1,36 @@
+/* Merdeka Cup: the page is only a dark frame around the canvas. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0d1b2e;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  touch-action: none;
+  background: #2f9e44;
+  box-shadow: 0 0 48px rgba(0, 0, 0, 0.6);
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.noscript {
+  color: #f8f9fa;
+  font: 18px system-ui, sans-serif;
+  text-align: center;
+}
